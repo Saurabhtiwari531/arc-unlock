@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { CONTENT, publicView } from "@/lib/content";
 import { ConnectWallet } from "@/components/ConnectWallet";
 import { GatewayBalance } from "@/components/GatewayBalance";
@@ -26,7 +27,13 @@ export default function Home() {
               testnet
             </span>
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-3">
+            <nav className="hidden gap-1 rounded-full border border-white/10 bg-white/5 p-1 text-sm sm:flex">
+              <span className="rounded-full bg-white/10 px-3 py-1 font-medium text-white">Unlock</span>
+              <Link href="/wallet" className="rounded-full px-3 py-1 text-white/55 transition hover:text-white">
+                Wallet
+              </Link>
+            </nav>
             <GatewayBalance />
             <ConnectWallet />
           </div>

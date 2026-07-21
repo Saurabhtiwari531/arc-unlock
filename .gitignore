@@ -27,3 +27,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 .vercel
+
+# solc compiler output / scratch verification payloads
+/contracts/build*
+/contracts/*.json

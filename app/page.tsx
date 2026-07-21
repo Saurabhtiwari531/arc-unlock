@@ -33,6 +33,9 @@ export default function Home() {
               <Link href="/wallet" className="rounded-full px-3 py-1 text-white/55 transition hover:text-white">
                 Wallet
               </Link>
+              <Link href="/mint" className="rounded-full px-3 py-1 text-white/55 transition hover:text-white">
+                Mint
+              </Link>
             </nav>
             <GatewayBalance />
             <ConnectWallet />

@@ -23,6 +23,9 @@ export default function WalletPage() {
                 Unlock
               </Link>
               <span className="rounded-full bg-white/10 px-3 py-1 font-medium text-white">Wallet</span>
+              <Link href="/mint" className="rounded-full px-3 py-1 text-white/55 transition hover:text-white">
+                Mint
+              </Link>
             </nav>
             <ConnectWallet />
           </div>
